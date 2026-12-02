@@ -1058,6 +1058,13 @@ elif page == "Camera Analysis":
                 "video": True,
                 "audio": False
             },
+            rtc_configuration={
+                "iceServers": [
+                    {
+                        "urls": ["stun:stun.l.google.com:19302"]
+                    }
+                ]
+            },
             async_processing=True
         )
 
