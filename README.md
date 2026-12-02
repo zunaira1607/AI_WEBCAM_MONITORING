@@ -41,3 +41,9 @@ Webcam access requires user permission. Local inference can process video on the
 
 ## Screenshots
 ![Dashboard Overview]()
+<img width="945" height="384" alt="sv5" src="https://github.com/user-attachments/assets/e603f576-aa30-4145-a44a-e1c89d3e48ad" />
+<img width="925" height="340" alt="sv4PNG" src="https://github.com/user-attachments/assets/ff5cd4a3-7780-4458-9887-e850d4499d95" />
+<img width="698" height="384" alt="sv3" src="https://github.com/user-attachments/assets/dc66ae65-c5e3-420b-aafe-1af6322d63db" />
+<img width="936" height="311" alt="sv2" src="https://github.com/user-attachments/assets/c02c2f2e-2250-4d01-8379-3c32f2640291" />
+<img width="927" height="354" alt="SV1" src="https://github.com/user-attachments/assets/e836cf38-42f8-4540-87c6-8ea54af74b49" />
+
