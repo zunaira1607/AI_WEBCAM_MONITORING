@@ -22,7 +22,7 @@ SafeVision AI is a computer vision project that uses deep learning to identify p
 - NumPy and Pandas
 
 ## Live Demo
-
+https://safevisionaimonitoring.streamlit.app/
 
 ## Run Locally
 
